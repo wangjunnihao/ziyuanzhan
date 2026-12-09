@@ -22,46 +22,6 @@
     },
     {
       "key": "cms_0003",
-      "name": "老色X资源站",
-      "type": 1,
-      "api": "https://apilsbzy1.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0004",
-      "name": "JKUN资源站",
-      "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0005",
-      "name": "玉兔资源站",
-      "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0006",
-      "name": "光速资源站",
-      "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0007",
       "name": "金鹰资源站",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod/",
@@ -71,10 +31,50 @@
       "group": "CMS采集"
     },
     {
-      "key": "cms_0008",
+      "key": "cms_0004",
+      "name": "光速资源站",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0005",
       "name": "麻豆资源站",
       "type": 1,
       "api": "https://91md.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0006",
+      "name": "玉兔资源站",
+      "type": 1,
+      "api": "https://apiyutu.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0007",
+      "name": "JKUN资源站",
+      "type": 1,
+      "api": "https://jkunzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0008",
+      "name": "老色X资源站",
+      "type": 1,
+      "api": "https://apilsbzy1.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -92,9 +92,9 @@
     },
     {
       "key": "cms_0010",
-      "name": "虎牙资源站",
+      "name": "红牛资源站",
       "type": 1,
-      "api": "https://huyazy.net/api.php/provide/vod/",
+      "api": "http://hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -102,9 +102,9 @@
     },
     {
       "key": "cms_0011",
-      "name": "百度云资源站",
+      "name": "豆豆资源站",
       "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/",
+      "api": "https://api.douapi.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -122,116 +122,6 @@
     },
     {
       "key": "cms_0013",
-      "name": "豆豆资源站",
-      "type": 1,
-      "api": "https://api.douapi.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0014",
-      "name": "爱坤资源站",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0015",
-      "name": "天涯影视资源站",
-      "type": 1,
-      "api": "https://tyyszyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0016",
-      "name": "越南资源站",
-      "type": 1,
-      "api": "https://api.vnzyz.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0017",
-      "name": "红牛资源站",
-      "type": 1,
-      "api": "http://hongniuzy2.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0018",
-      "name": "索尼采集站",
-      "type": 1,
-      "api": "https://suonizy.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0019",
-      "name": "鸭鸭资源站",
-      "type": 1,
-      "api": "https://cj.yayazy.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0020",
-      "name": "森林资源站",
-      "type": 1,
-      "api": "https://slapibf.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0021",
-      "name": "牛牛资源",
-      "type": 1,
-      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0022",
-      "name": "最大资源站",
-      "type": 1,
-      "api": "http://zuidazy.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0023",
-      "name": "小鸡资源站",
-      "type": 1,
-      "api": "https://api.xiaojizy.live/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0024",
       "name": "155资源站",
       "type": 1,
       "api": "https://155api.com/api.php/provide/vod/",
@@ -241,87 +131,87 @@
       "group": "CMS采集"
     },
     {
-      "key": "cms_0025",
-      "name": "新极品资源站",
+      "key": "cms_0014",
+      "name": "越南资源站",
       "type": 1,
-      "api": "https://jipinvip1.com/api.php/provide/vod/",
+      "api": "https://api.vnzyz.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "group": "CMS采集"
     },
     {
-      "key": "cms_0026",
-      "name": "大X子资源站",
+      "key": "cms_0015",
+      "name": "森林资源站",
       "type": 1,
-      "api": "https://apidanaizi.com/api.php/provide/vod/",
+      "api": "https://slapibf.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "group": "CMS采集"
     },
     {
-      "key": "cms_0027",
-      "name": "奥斯卡资源站",
+      "key": "cms_0016",
+      "name": "爱坤资源站",
       "type": 1,
-      "api": "https://aosikazy.com/api.php/provide/vod/",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "group": "CMS采集"
     },
     {
-      "key": "cms_0028",
-      "name": "杏吧资源站",
+      "key": "cms_0017",
+      "name": "天涯影视资源站",
       "type": 1,
-      "api": "https://json.xingba222.com/api.php/provide/vod/",
+      "api": "https://tyyszyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "group": "CMS采集"
     },
     {
-      "key": "cms_0029",
-      "name": "魔都资源站",
+      "key": "cms_0018",
+      "name": "虎牙资源站",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "api": "https://huyazy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "group": "CMS采集"
     },
     {
-      "key": "cms_0030",
-      "name": "暴风资源站",
+      "key": "cms_0019",
+      "name": "牛牛资源",
       "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "group": "CMS采集"
     },
     {
-      "key": "cms_0031",
-      "name": "乐播资源站",
+      "key": "cms_0020",
+      "name": "最大资源站",
       "type": 1,
-      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "api": "http://zuidazy.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "group": "CMS采集"
     },
     {
-      "key": "cms_0032",
-      "name": "樱花资源站",
+      "key": "cms_0021",
+      "name": "百度云资源站",
       "type": 1,
-      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "group": "CMS采集"
     },
     {
-      "key": "cms_0033",
+      "key": "cms_0022",
       "name": "豪华资源站",
       "type": 1,
       "api": "https://haohuazy.com/api.php/provide/vod/",
@@ -331,10 +221,120 @@
       "group": "CMS采集"
     },
     {
-      "key": "cms_0034",
-      "name": "番号资源站",
+      "key": "cms_0023",
+      "name": "新极品资源站",
       "type": 1,
-      "api": "http://fhapi9.com/api.php/provide/vod/",
+      "api": "https://jipinvip1.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0024",
+      "name": "杏吧资源站",
+      "type": 1,
+      "api": "https://json.xingba222.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0025",
+      "name": "大X子资源站",
+      "type": 1,
+      "api": "https://apidanaizi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0026",
+      "name": "索尼采集站",
+      "type": 1,
+      "api": "https://suonizy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0027",
+      "name": "鸭鸭资源站",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0028",
+      "name": "魔都资源站",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0029",
+      "name": "奶香香资源站",
+      "type": 1,
+      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0030",
+      "name": "奥斯卡资源站",
+      "type": 1,
+      "api": "https://aosikazy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0031",
+      "name": "暴风资源站",
+      "type": 1,
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0032",
+      "name": "非凡资源站",
+      "type": 1,
+      "api": "https://ffzy5.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0033",
+      "name": "乐播资源站",
+      "type": 1,
+      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0034",
+      "name": "樱花资源站",
+      "type": 1,
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -342,26 +342,6 @@
     },
     {
       "key": "cms_0035",
-      "name": "百花资源站",
-      "type": 1,
-      "api": "https://bhziyuan.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0036",
-      "name": "猫眼资源",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0037",
       "name": "速播资源站",
       "type": 1,
       "api": "https://subocj.com/api.php/provide/vod/",
@@ -371,10 +351,30 @@
       "group": "CMS采集"
     },
     {
-      "key": "cms_0038",
-      "name": "黑料资源站",
+      "key": "cms_0036",
+      "name": "360资源站",
       "type": 1,
-      "api": "https://heiliaozyapi.com/api.php/provide/vod/",
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0037",
+      "name": "百花资源站",
+      "type": 1,
+      "api": "https://bhziyuan.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0038",
+      "name": "番号资源站",
+      "type": 1,
+      "api": "http://fhapi9.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -382,9 +382,9 @@
     },
     {
       "key": "cms_0039",
-      "name": "精品X资源站",
+      "name": "爱奇艺资源站",
       "type": 1,
-      "api": "https://www.jingpinx.com/api.php/provide/vod/",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -392,9 +392,9 @@
     },
     {
       "key": "cms_0040",
-      "name": "辣椒资源站",
+      "name": "精品X资源站",
       "type": 1,
-      "api": "https://apilj.com/api.php/provide/vod/",
+      "api": "https://www.jingpinx.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -412,6 +412,36 @@
     },
     {
       "key": "cms_0042",
+      "name": "黑料资源站",
+      "type": 1,
+      "api": "https://heiliaozyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0043",
+      "name": "辣椒资源站",
+      "type": 1,
+      "api": "https://apilj.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0044",
+      "name": "猫眼资源",
+      "type": 1,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "CMS采集"
+    },
+    {
+      "key": "cms_0045",
       "name": "桃花资源站",
       "type": 1,
       "api": "https://thzy1.me/api.php/provide/vod/",
@@ -421,7 +451,7 @@
       "group": "CMS采集"
     },
     {
-      "key": "cms_0043",
+      "key": "cms_0046",
       "name": "鲨鱼资源站",
       "type": 1,
       "api": "https://shayuapi.com/api.php/provide/vod/",
@@ -431,17 +461,7 @@
       "group": "CMS采集"
     },
     {
-      "key": "cms_0044",
-      "name": "非凡资源站",
-      "type": 1,
-      "api": "https://ffzy5.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0045",
+      "key": "cms_0047",
       "name": "艾旦资源站",
       "type": 1,
       "api": "https://lovedan.net/api.php/provide/vod/",
@@ -451,40 +471,10 @@
       "group": "CMS采集"
     },
     {
-      "key": "cms_0046",
-      "name": "爱奇艺资源站",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0047",
+      "key": "cms_0048",
       "name": "茅台资源站",
       "type": 1,
       "api": "https://mtzy5.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0048",
-      "name": "360资源站",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "CMS采集"
-    },
-    {
-      "key": "cms_0049",
-      "name": "奶香香资源站",
-      "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
